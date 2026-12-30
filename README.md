@@ -1,4 +1,4 @@
-![Shariq Shafi — Web development, QA and AI](assets/banner.svg)
+<img src="./shariq.svg" width="100%" alt="Shariq Shafi"/>
 
 ### Hi, I’m Shariq
 
