@@ -1,23 +1,16 @@
 <img src="./shariq.svg" width="100%" alt="Shariq Shafi"/>
 
-### Hi, I’m Shariq
 
-I’m a computer science graduate based in India, open to **junior web development and QA roles**.
+<br>
 
-I like to start with a small question. What happens if someone clicks “Submit” twice on a slow connection? That’s the kind of detail that draws me to both building interfaces and testing them.
+I’m Shariq, a computer science graduate interested in the intersection of **software engineering, artificial intelligence, and product design.**
 
-### Tools I’m learning
+I enjoy taking ideas from their earliest sketches to working software, thinking through how things should look, how they should work, and where automation makes sense.
 
-![JavaScript, React, Node.js, MongoDB and Git](assets/tools.svg)
+Currently exploring full-stack development, AI agents, and the engineering behind intelligent applications.
 
-### Current focus
+<br>
 
-**Web development** · Tracing a request from a React form to the database and back.  
-**Test automation** · Writing repeatable checks for slow responses and duplicate submissions.  
-**AI** · Exploring how AI can suggest edge cases, then checking those ideas by hand.
+[LinkedIn ↗](https://www.linkedin.com/in/shariqshafii/)
 
-I’d love to connect with developers and testers who enjoy comparing how they approach a bug.
-
-[Follow @shariqshafi](https://github.com/shariqshafi) · [View contribution history](https://github.com/shariqshafi#js-contribution-activity)
-
-![](assets/footer.svg)
+---
